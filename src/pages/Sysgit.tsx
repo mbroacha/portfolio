@@ -39,8 +39,7 @@ export const Sysgit = () => (
       items={[
         { label: "Role", value: <span className="text-primary">Design Lead, sole designer</span> },
         { label: "Timeline", value: "2023 - 2026" },
-        { label: "Scope", value: "Product, design system, research, strategy, brand, front-end PRs" },
-        { label: "Page", value: "Overview. Detail available on request" },
+        { label: "Scope", value: "Product, design system, research, strategy, brand, front-end code" },
       ]}
     />
 
